@@ -1,0 +1,116 @@
+@import url("https://fonts.googleapis.com/css2?family=DynaPuff:wght@400..700&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap");
+
+body {
+	width: 100%;
+	min-height: 100vh;
+  margin: 0;
+  padding: 1rem;
+  box-sizing: border-box;
+	background-color: #ff8e7a; /* Fallback color */
+	background-image: linear-gradient(
+		135deg,
+		#ff8e7a 0%,
+		#ff69b4 50%,
+		#e658ff 100%
+	);
+
+	display: flex;
+	justify-content: center;
+	align-items: center;
+  overflow-x: hidden;
+
+	font-family: "DynaPuff", system-ui;
+	font-optical-sizing: auto;
+	font-style: normal;
+}
+
+.main-container, .yes-container {
+  width: 100%;
+  max-width: 600px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.heading {
+	text-align: center;
+	font-size: clamp(1.8rem, 10vw, 3rem);
+  line-height: 1.2;
+  margin-bottom: 0.5rem;
+}
+
+.gif-container {
+	height: 250px;
+	width: 100%;
+	display: flex;
+	justify-content: center;
+	margin: 1rem 0;
+}
+
+img {
+	height: auto;
+  max-height: 250px;
+	width: 100%;
+  max-width: 300px;
+  object-fit: contain;
+	border-radius: 1rem;
+}
+
+.btn-container {
+	width: 100%;
+	display: flex;
+	justify-content: center;
+  align-items: center;
+	gap: 1rem;
+  flex-wrap: wrap; /* Important for growing 'Yes' button */
+
+	button {
+		font-size: 2rem;
+		padding: 0.5rem 1rem;
+		color: white;
+		border: none;
+		border-radius: 0.4rem;
+	}
+	.yes-btn {
+		background-color: #52c560ff;
+		color: white;
+		border: none;
+		padding: 0.8rem 1.5rem;
+		border-radius: 25px;
+		font-weight: 600;
+		box-shadow: 0 4px 15px rgba(127, 182, 133, 0.4);
+		transition: transform 0.2s ease;
+    font-size: clamp(1.5rem, 8vw, 2.5rem);
+	}
+
+	.no-btn {
+		background-color: #eb4c4cff;
+		color: white;
+		border: none;
+		padding: 0.6rem 1.2rem;
+		border-radius: 15px;
+		font-weight: 600;
+		box-shadow: 0 4px 15px rgba(242, 141, 141, 0.4);
+		transition: transform 0.2s ease, left 0.2s ease, top 0.2s ease;
+    font-size: clamp(1rem, 5vw, 1.5rem);
+    white-space: nowrap;
+	}
+
+	.yes-btn:hover,
+	.no-btn:hover {
+		transform: scale(1.02);
+		cursor: pointer;
+	}
+}
+
+.success-message {
+  font-size: clamp(1.2rem, 6vw, 2rem);
+  text-align: center;
+  padding: 1rem;
+  margin-top: 1rem;
+  line-height: 1.4;
+}
+
+.yes-container {
+  display: none;
+}
